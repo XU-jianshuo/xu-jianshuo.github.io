@@ -294,7 +294,7 @@
     "998692",
     "999118"
   ],
-  "lastSuccessfulRun": "2026-12-07T09:30:15.720016+00:00",
+  "lastSuccessfulRun": "2026-12-14T15:18:40.637243+00:00",
   "knowledgeBaseStatuses": {
     "G01": {
       "title": "关于印发《非车险综合治理行动方案》的通知",
@@ -849,5 +849,5 @@
       "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=359816&itemId=928"
     }
   },
-  "lastRunDirectory": "output/weekly_updates/2026-12-07"
+  "lastRunDirectory": "output/weekly_updates/2026-12-14"
 }
